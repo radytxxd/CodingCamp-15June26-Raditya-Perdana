@@ -1,1 +1,80 @@
-/* css/style.css — To-Do Life Dashboard styles */
+:root {
+    --bg-color: #f4f4f9;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --primary-color: #4CAF50;
+    --btn-hover: #45a049;
+    --danger-color: #f44336;
+}
+
+[data-theme="dark"] {
+    --bg-color: #1e1e2e;
+    --text-color: #f5f5f5;
+    --card-bg: #282a36;
+    --primary-color: #6272a4;
+    --btn-hover: #7b8bd6;
+    --danger-color: #ff5555;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dashboard-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn:hover { background-color: var(--btn-hover); }
+.btn-theme { margin-bottom: 20px; padding: 10px; cursor: pointer; }
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Todo Styles */
+ul { list-style-type: none; padding: 0; }
+li {
+    background: var(--bg-color);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.completed { text-decoration: line-through; opacity: 0.7; }
+.delete-btn { background-color: var(--danger-color); color: white; border: none; padding: 5px 10px; cursor: pointer; border-radius: 3px; }
+
+/* Links */
+.links-container { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 15px;}
+.quick-link { text-decoration: none; background: var(--primary-color); color: white; padding: 10px 15px; border-radius: 5px; }
